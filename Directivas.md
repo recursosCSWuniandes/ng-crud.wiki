@@ -1,4 +1,3 @@
-#Uso de directivas
 En AngularJS, las [directivas](https://docs.angularjs.org/guide/directive) son una herramienta que permite extender HTML para encapsular y reutilizar elementos visuales y su comportamiento. Creando una directiva es posible, por ejemplo, crear una etiqueta HTML que se renderice a una tabla, pasando como parámetro (a través de atributos HTML) los datos a desplegar y su estructura. De esta manera, funcionalidades como listar un conjunto de datos pueden encapsularse en un componente.
 
 Las directivas pueden extender elementos HTML, atributos, clases y comentarios, aunque se sugiere evitar los dos últimos.
