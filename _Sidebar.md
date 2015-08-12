@@ -1,2 +1,2 @@
 - [Home]()
-- [Functional View](Vista-funcional.md)
+- [Functional View](Vista-funcional)
