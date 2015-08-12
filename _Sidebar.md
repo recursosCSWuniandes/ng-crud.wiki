@@ -1,3 +1,4 @@
 - [Home]()
-- [Functional View](Vista-funcional)
+- [Dependencias](Dependencias)
+- [Vista Funcional](Vista-funcional)
 - [Directivas](Directivas)
