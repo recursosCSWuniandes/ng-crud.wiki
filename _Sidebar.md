@@ -5,4 +5,5 @@
   - [Vista Funcional](Vista-funcional)
   - [Directivas](Directivas)
   - [Extensión de componentes](Extensión-de-componentes)
+  - [Acciones](Acciones)
 - [ngCrudMock]()
