@@ -1,4 +1,5 @@
 - [Home]()
-- [Dependencias](Dependencias)
-- [Vista Funcional](Vista-funcional)
-- [Directivas](Directivas)
+- ngCrud
+  - [Dependencias](Dependencias)
+  - [Vista Funcional](Vista-funcional)
+  - [Directivas](Directivas)
