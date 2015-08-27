@@ -1,5 +1,9 @@
 #¿Cómo extender un servicio?
-Para extender un servicio y añadirle la funcionalidad para hacer solicitudes RESTful, es necesario inyectar la utilidad `CrudCreator` del módulo `ngCrud`. Esta utilidad cuenta con la función `extendService`, la cual recibe como parámetro el servicio a extender, y la URI con la cual debe comunicarse.
+ngCrud permite extender servicios de AngularJS añadiéndoles la funcionalidad requerida para realizar solicitudes *HTTP REST* al servidor evitando repetir código. De esta forma se estandariza la manera de comunicarse con el servidor y facilitar la creación de nuevos servicios especificando únicamente la URI con la que debe comunicarse.
+
+Para poder usar el módulo CRUD es necesario crear un servicio encargado de realizar peticiones *HTTP REST* al servidor. Este servicio heredará las funcionalidades ofrecidas por el módulo. Esto se hace invocando la función `extendService` del servicio `CRUDCreator`, la cual añadirá a quien hereda, todas las opciones para realizar peticiones HTTP REST al servidor siguiendo un estándar para operaciones CRUD.
+
+![](https://cacoo.com/diagrams/TJt463DiEOeK3uZL-BE225.png)
 
 ```javascript
 mod.service('countryService', ['CrudCreator', 'country.uri', function (CrudCreator, uri) {
@@ -31,6 +35,10 @@ Al extender un servicio, se crean en él las siguientes propiedades:
 * `deleteRecord`: Función encargada de realizar una petición al backend para eliminar un registro a partir de su `id`.
 
 #¿Cómo extender un controlador?
+El módulo CRUD ofrece también la posibilidad de añadir funcionalidad a controladores con el fin de proveer el comportamiento necesario para las operaciones CRUD a otros controladores, que después serán asociados a una plantilla.
+
+![](https://cacoo.com/diagrams/TJt463DiEOeK3uZL-11044.png)
+
 Para extender un controlador igualmente se inyecta el servicio `CrudCreator`, y se invoca la función `extendController`
 
 ```javascript
