@@ -15,6 +15,13 @@ La plantilla genérica espera recibir un modelo, el cual es un objeto con dos at
             displayName: 'UserId',
             type: 'String',
             required: true
+        }, {
+            name: 'product',
+            displayName: 'Product',
+            type: 'Reference',
+            service: 'productService',
+            options: [],
+            required: true
         }], 
     childs: [{
             name: 'cartItems',
@@ -44,4 +51,6 @@ Actualmente, los tipos de campo aceptados son los siguientes:
 - `Date`: Se trata como un campo de texto, pero al editar se despliega un datepicker.
 - `Image`: Es un campo de texto destinado a almacenar la URL de una imagen. Al usar el modo galería se muestra la imagen. En modo lista se crea un link a la imagen.
 - `Computed`: Es un campo calculado. Estos campos no se persisten en el servidor. Para este tipo de campos debe crearse un atributo adicional llamado `fn`, el cual debe tener una función que recibe como único parámetro un registro (instancia de la entidad) y retorna el valor calculado a partir de sus atributos.
-- `Reference`: 
+- `Reference`: Este es un campo que hace referencia a una instancia de otra entidad. En el formulario se muestra como un campo de selección. Estos campos deben tener dos atributos adicionales:
+  - `service`: Nombre del servicio encargado de hacer las peticiones REST para la entidad.
+  - `options`: Arreglo donde se guarda la lista de registros de la entidad referenciada.
