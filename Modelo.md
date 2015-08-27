@@ -1,3 +1,11 @@
+Una de las características que hace posible la reutilización de plantillas a partir de directivas, es la posibilidad de configurarlas a partir de parámetros de entrada.
+
+Por ejemplo, la directiva **listRecords** acepta como parámetros el modelo de datos, los datos, y el conjunto de acciones por registro. Con estos parámetros despliega la información necesaria con el comportamiento que tiene predefinido.
+
+Para entregar dichos parámetros a la directiva, el controlador debe asignar en el scope una referencia al modelo para que la directiva pueda accederlo.
+
+![](https://cacoo.com/diagrams/TJt463DiEOeK3uZL-2B32E.png)
+
 La plantilla genérica espera recibir un modelo, el cual es un objeto con dos atributos, uno obligatorio y el otro opcional.
 
 - `fields` es un arreglo con los campos correspondientes a la entidad a mostrar
