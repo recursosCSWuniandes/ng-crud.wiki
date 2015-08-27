@@ -30,10 +30,18 @@ La plantilla genérica espera recibir un modelo, el cual es un objeto con dos at
 Actualmente, todos los objetos en el arreglo fields deben tener los siguientes atributos:
 - `name`: Corresponde al identificador del atributo. Este será el nombre del atributo asignado a los registros creados y editados.
 - `displayName`: Este atributo corresponde al nombre que se mostrará en la interfaz gráfica para dicho atributo.
-- `type`: Define el tipo de atributo. Dependiendo del valor de este campo puede variar la configuración (ver [Tipos de campos](#)
+- `type`: Define el tipo de atributo. Dependiendo del valor de este campo puede variar la configuración (ver [Tipos de campos](#tipos-de-campos))
 - `required`: Determina si el atributo es requerido. Este valor impacta la interfaz gráfica del formulario.
 
 ## Tipos de campos
-Actualmente, los tipos de campo aceptados, y sus respectivas configuraciones son los siguientes:
+Actualmente, los tipos de campo aceptados son los siguientes:
 
-- 
+- `String`: Corresponde a un campo de texto.
+- `Integer`: Corresponde a un campo numérico.
+- `Long`: Corresponde a un campo numérico.
+- `Currency`: Se trata como un campo numérico, pero al visualizarlo se muestra como divisa.
+- `Boolean`: Corresponde a un campo Booleano
+- `Date`: Se trata como un campo de texto, pero al editar se despliega un datepicker.
+- `Image`: Es un campo de texto destinado a almacenar la URL de una imagen. Al usar el modo galería se muestra la imagen. En modo lista se crea un link a la imagen.
+- `Computed`: Es un campo calculado. Estos campos no se persisten en el servidor. Para este tipo de campos debe crearse un atributo adicional llamado `fn`, el cual debe tener una función que recibe como único parámetro un registro (instancia de la entidad) y retorna el valor calculado a partir de sus atributos.
+- `Reference`: 
