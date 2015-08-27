@@ -4,4 +4,5 @@
   - [Modelo visual](Modelo)
   - [Vista Funcional](Vista-funcional)
   - [Directivas](Directivas)
+  - [Extensión de componentes](Extensión-de-componentes)
 - [ngCrudMock]()
