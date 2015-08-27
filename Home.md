@@ -1,10 +1,3 @@
-#API
-A continuación se lista los diferentes servicios que ofrece ngCrud y el API que presentan para interactuar con los mismos.
+ngCrud es una librería desarrollada con el objetivo de poder crear aplicaciones con operaciones CRUD en AngularJS de manera rápida y extensible.
 
-##Actions Service
-El servicio `actionsService` permite la creación de un objeto con las acciones predeterminadas para operaciones CRUD. Este servicio cuenta con dos funciones:
-
-Atributo|Tipo|Descripción|Parámetros|Retorno|Formato
-:---:|:---:|:---:|:---:|:---:|:---:
-buildGlobalActions|Función|Crea un objeto javascript con las acciones globales (aquellas a ser usadas en el toolbar)|*Ninguno*|Objeto con acciones globales genéricas|`{accion1: {displayName: '', icon: '', fn: function(){}, show: function(){}}}`
-buildRecordActions|Función|Crea un objeto javascript con las acciones por registro (aquellas que aparecen en la vista de lista en la columna **Actions**|*Ninguno*|Objecto con acciones por registro genéricas|`{accion1: {displayName: '', icon: '', fn: function(){}, show: function(){}}}`
+Esta librería ofrece un API a través del cual se puede extender el comportamiento de componentes de AngularJS con el fin de reutilizar la lógica de operaciones CRUD desde un sólo lugar.
