@@ -1,6 +1,7 @@
 - [Home]()
 - [ngCrud](API-ngCrud)
   - [Dependencias](Dependencias)
+  - [Modelo visual](Modelo)
   - [Vista Funcional](Vista-funcional)
   - [Directivas](Directivas)
 - [ngCrudMock]()
