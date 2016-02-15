@@ -12,6 +12,11 @@ Se usa como un elemento HTML
 </list-records>
 ```
 
+- `fields`: Configuración de los campos a visualizar. Ver [Modelo][model]
+- `records`: Colección de datos a mostrar. Se mostrará únicamente los atributos incluidos en el modelo.
+- `actions`: Configuración de las acciones por registro. Ver [Acciones][actions]
+- `checklist`: Bandera para indicar si se debe mostrar la casilla de selección.
+
 # Ejemplo
 ```html
 <list-records
@@ -22,35 +27,5 @@ Se usa como un elemento HTML
 </list-records>
 ```
 
-```javascript
-$scope.myFields = [{
-                name: 'name',
-                displayName: 'Name',
-                type: 'String',
-                required: true
-            }];
-$scope.myRecords = [{id: 1, name: 'Goku'}, {id: 2, name: 'Gohan'}, {id: 3, name: 'Goten'}];
-$scope.myActions = {
-        save: {
-            displayName: 'Save',
-            icon: 'save',
-            fn: function () {
-                ctrl.saveRecord();
-            },
-            show: function () {
-                return !ctrl.readOnly && ctrl.editMode;
-            }
-        },
-        cancel: {
-            displayName: 'Cancel',
-            icon: 'remove',
-            fn: function () {
-                ctrl.fetchRecords();
-            },
-            show: function () {
-                return !ctrl.readOnly && ctrl.editMode;
-            }
-        }
-    };
-$scope.showCheckList = true;
-```
+[model]: https://github.com/recursosCSWuniandes/ng-crud/wiki/Modelo "Modelo"
+[actions]: https://github.com/recursosCSWuniandes/ng-crud/wiki/Acciones "Acciones"
