@@ -1,6 +1,5 @@
 - [Home](Home)
 - [Dependencias](Dependencias)
-- [Vista Funcional](Vista-funcional)
 - [Modelo visual](Modelo)
 - [Acciones](Acciones)
 - [API](API-ngCrud)
