@@ -1,0 +1,16 @@
+Aquí se puede encontrar una lista de los servicios que ofrece ngCrud a través de su API:
+
+- [Constants]()
+  - [CrudTemplateURL]()
+  - [CrudCtrlAlias]()
+- [Servicios]()
+  - [CrudCreator]()
+  - [modalService]()
+- [Directivas]()
+  - [searchBar]()
+  - [listRecords]()
+  - [gallery]()
+  - [toolbar]()
+  - [crudForm]()
+  - [datePicker]()
+  - [childController]()
