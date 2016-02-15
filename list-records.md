@@ -12,9 +12,9 @@ Se usa como un elemento HTML
 </list-records>
 ```
 
-- `fields`: Configuración de los campos a visualizar. Ver [Modelo][model]
+- `fields`: Configuración de los campos a visualizar. Ver [Modelo][model].
 - `records`: Colección de datos a mostrar. Se mostrará únicamente los atributos incluidos en el modelo.
-- `actions`: Configuración de las acciones por registro. Ver [Acciones][actions]
+- `actions`: Configuración de las acciones por registro. Ver [Acciones][actions].
 - `checklist`: Bandera para indicar si se debe mostrar la casilla de selección.
 
 # Ejemplo
