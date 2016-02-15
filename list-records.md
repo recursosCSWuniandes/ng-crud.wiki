@@ -1,5 +1,5 @@
 # Descripción
-Use esta directiva para listar una colección de datos siguiendo una estructura definida.
+Use esta directiva para listar una colección de datos en formato tabla.
 
 #Uso
 Se usa como un elemento HTML
