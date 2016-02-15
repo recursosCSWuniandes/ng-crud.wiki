@@ -11,5 +11,5 @@
     - [childController](child-controller)
     - [searchBar](search-bar)
   - [Servicios]()
-    - [ngCrud](Extensión-de-componentes)
+    - [CrudCreator](Extensión-de-componentes)
 - [ngCrudMock]()
