@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Modelo visual](Modelo)
+- [Modelo](Modelo)
 - [Acciones](Acciones)
 - [API](API-ngCrud)
   - [Directivas](Directivas)
