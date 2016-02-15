@@ -4,7 +4,7 @@ Por ejemplo, la directiva **listRecords** acepta como parámetros el modelo de d
 
 Para entregar dichos parámetros a la directiva, el controlador debe asignar en el scope una referencia al modelo para que la directiva pueda accederlo.
 
-![](https://cacoo.com/diagrams/TJt463DiEOeK3uZL-2B32E.png)
+![Functional view for model][model]
 
 La plantilla genérica espera recibir un modelo, el cual es un objeto con dos atributos, uno obligatorio y el otro opcional.
 
@@ -62,3 +62,5 @@ Actualmente, los tipos de campo aceptados son los siguientes:
 - `Reference`: Este es un campo que hace referencia a una instancia de otra entidad. En el formulario se muestra como un campo de selección. Estos campos deben tener dos atributos adicionales:
   - `service`: Nombre del servicio encargado de hacer las peticiones REST para la entidad.
   - `options`: Arreglo donde se guarda la lista de registros de la entidad referenciada.
+
+[model]: https://cacoo.com/diagrams/EFmA8VfGtmeqgwPC-2B32E.png "Vista funcional del modelo"
