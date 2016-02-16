@@ -5,10 +5,10 @@ Use esta directiva para listar una colección de datos como fichas, con la capac
 Se usa como un elemento HTML
 ```html
 <list-records
-    fields="Object"
-    records="Array"
-    actions="Array"
-    checklist="boolean">
+    fields="=*Object"
+    records="=*Array"
+    actions="=*?Array"
+    checklist="=?boolean">
 </list-records>
 ```
 
