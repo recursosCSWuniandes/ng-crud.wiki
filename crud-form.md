@@ -12,7 +12,7 @@ Se usa como un elemento HTML
 
 # Ejemplo
 ```html
-<crud-form name="'Book'" fields="Array" record="Object"></crud-form>
+<crud-form name="'Book'" fields="model.fields" record="myRecord"></crud-form>
 ```
 
 [model]: https://github.com/recursosCSWuniandes/ng-crud/wiki/Modelo "Modelo"
