@@ -27,6 +27,6 @@ A continuación se encuentra la lista de directivas implementadas por ngCrud y s
 - [crudForm](crud-form)
 - [searchBar](search-bar)
 
-> Los ejemplos en la documentación de cada directiva tienen un prefijo que corresponden al tipo de *binding* que se realiza. Para mayor información ver [$compile][$compile]
+> Los ejemplos de uso en la documentación de cada directiva tienen un prefijo que corresponden al tipo de *binding* que se realiza, seguido de el tipo de dato que espera recibir la directiva. Para mayor información ver [$compile][$compile]
 
 [$compile]: https://docs.angularjs.org/api/ng/service/$compile "$Compile de AngularJS"
