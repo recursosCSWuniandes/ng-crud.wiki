@@ -19,10 +19,14 @@ En el siguiente ejemplo, se puede ver el uso de tres directivas:
 </div>
 ```
 
-ngCrud implementa las siguientes directivas, que pueden incluirse en cualquier plantilla siempre y cuando se importe el módulo:
+A continuación se encuentra la lista de directivas implementadas por ngCrud y su respectiva documentación.
 - [listRecords](list-records)
 - [gallery](gallery)
 - [toolbar](toolbar)
 - [datePicker](date-picker)
 - [crudForm](crud-form)
 - [searchBar](search-bar)
+
+> Los ejemplos en la documentación de cada directiva tienen un prefijo que corresponden al tipo de *binding* que se realiza. Para mayor información ver [$compile][$compile]
+
+[$compile]: https://docs.angularjs.org/api/ng/service/$compile "$Compile de AngularJS"
