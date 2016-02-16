@@ -4,7 +4,7 @@ Use esta directiva para crear formularios a partir de la definición del modelo 
 #Uso
 Se usa como un elemento HTML
 ```html
-<crud-form name="$String" fields="$Array" record="$Object"></crud-form>
+<crud-form name="=String" fields="=*Array" record="=Object"></crud-form>
 ```
 - `name`: Identificador para poner como prefijo en todos los elementos HTML.
 - `fields`: Configuración de los campos a visualizar. Ver [Modelo][model].
