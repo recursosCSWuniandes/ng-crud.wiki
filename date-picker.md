@@ -6,7 +6,7 @@ Usar esta directiva cuando se necesite crear rápidamente un campo de selección
 # Uso
 
 ```html
-<date-picker value="$myValue" model="$fieldModel"></date-picker>
+<date-picker value="=myValue" model="=fieldModel"></date-picker>
 ```
 # Ejemplo
 ```html
