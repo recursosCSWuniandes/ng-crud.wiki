@@ -20,38 +20,9 @@ En el siguiente ejemplo, se puede ver el uso de tres directivas:
 ```
 
 ngCrud implementa las siguientes directivas, que pueden incluirse en cualquier plantilla siempre y cuando se importe el módulo:
-
-##**listRecords**
-Esta directiva permite desplegar un conjunto de datos en forma de tabla de acuerdo al tipo de dato que almacena. Acepta los siguientes parámetros:
-
-Nombre|Descripción|Formato
-:--:|:--|:--:
-model|Estructura de los datos a desplegar. Define el id, el nombre de despliegue, y el tipo de dato que se presentará en cada columna|`[]`
-records|Colección de datos a desplegar en la tabla. Los datos recibidos deben tener los campos definidos en el modelo.|`[{}]`
-actions|Colección de acciones a ejecutar por registro. Cada objeto de la colección corresponde a un botón por registro y su configuración. Cada acción debe proveer una función que acepte el registro seleccionado para realizar acciones con el mismo.|`[{}]`
-
-##**crudForm**
-Esta directiva permite desplegar un formulario para editar datos correspondientes a un registro. Acepta los siguientes parámetros:
-
-Nombre|Descripción|Formato
-:--:|:--|:--:
-name|Nombre para los atributos `id` y `name` de cada `input`|`String`
-model|Modelo de los datos para el formulario. Es una colección de objetos que definen los atributos de cada campo a desplegar.|`[{name: '', displayName: '', required: true, type: 'String', options: [], service: ''}]`
-record|Objeto en el cual se guardará la información diligenciada.|`{}`
-
-##**toolbar**
-Esta directiva permite desplegar un toolbar con acciones globales. Recibe los siguientes parámetros.
-
-Nombre|Descripción|Formato
-:--:|:--|:--:
-name|Nombre para los atributos `id` de cada `button`|`String`
-displayName|Nombre a mostrar en el encabezado del toolbar.|`String`
-actions|Conjunto de acciones a ejecutar. Cada objeto de la colección corresponde a un botón del toolbar y su configuración.|`[{name: '', displayName: '', icon: '', fn: function, show: function}]`
-
-##**datePicker**
-Esta directiva permite incluir un elemento `input` con la opción de desplegar un calendario para seleccionar una fecha.
-
-Nombre|Descripción|Formato
-:--:|:--|:--:
-value|Variable en la cual se guardará la fecha seleccionada|`String`
-model|Configuración del campo|`{name: '', displayName: '', required: true, type: 'String'}`
+- [listRecords](list-records)
+- [gallery](gallery)
+- [toolbar](toolbar)
+- [datePicker](date-picker)
+- [crudForm](crud-form)
+- [searchBar](search-bar)
