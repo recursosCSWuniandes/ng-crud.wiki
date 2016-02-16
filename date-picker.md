@@ -13,4 +13,4 @@ Usar esta directiva cuando se necesite crear rápidamente un campo de selección
 <date-picker value="record.birthDate" model="myModel.birthDate"></date-picker>
 ```
 
-[model]: http://www.google.com "Modelo"
+[model]: https://github.com/recursosCSWuniandes/ng-crud/wiki/Modelo "Modelo"
