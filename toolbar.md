@@ -4,9 +4,9 @@ La directiva de toolbar permite crear rápidamente un menú con acciones globale
 # Uso
 
 ```html
-<toolbar name="String"
-    display-name="String"
-    actions="Object">
+<toolbar name="=String"
+    display-name="=String"
+    actions="=*Object">
 </toolbar>
 ```
 
