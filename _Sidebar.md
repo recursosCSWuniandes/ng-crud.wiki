@@ -8,7 +8,6 @@
     - [toolbar](toolbar)
     - [datePicker](date-picker)
     - [crudForm](crud-form)
-    - [childController](child-controller)
     - [searchBar](search-bar)
   - [Servicios]()
     - [CrudCreator](Extensión-de-componentes)
