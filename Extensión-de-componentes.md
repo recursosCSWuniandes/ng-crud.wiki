@@ -1,5 +1,5 @@
 # ¿Cómo extender un controlador?
-El módulo CRUD ofrece la posibilidad extender controladores con el fin de añadir el comportamiento necesario para ejecutar operaciones CRUD. De esta manera, el desarrollador puede crear rápidamente interfaces para el manejo de operaciones básicas, y dedicar mayor esfuerzo a las funcionalidades más especializadas.
+El módulo CRUD ofrece la posibilidad de extender controladores con el fin de añadir el comportamiento necesario para ejecutar operaciones CRUD. De esta manera, el desarrollador puede crear rápidamente interfaces para el manejo de operaciones básicas y dedicar mayor esfuerzo a las funcionalidades más especializadas.
 
 ![](https://cacoo.com/diagrams/TJt463DiEOeK3uZL-11044.png)
 
@@ -21,7 +21,7 @@ function (ngCrud, $scope, url, model) {
 }]);
 ```
 
-Al extender un controlador, se crean en él las siguientes propiedades:
+Al extender un controlador, se crea en él las siguientes propiedades:
 
 ## Variables del controlador
 * `editMode`: Esta variable define si la aplicación se encuentra en modo de edición o no. En modo edición, es posible crear o editar un registro. De lo contrario se despliega la lista de registros.
